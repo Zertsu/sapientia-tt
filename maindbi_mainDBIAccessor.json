@@ -6899,22 +6899,22 @@
       }
     ],
     "changeEvents": {
-      "dbi:teachers": 5087046,
-      "dbi:subjects": 3620843,
-      "dbi:classrooms": 1002632,
-      "dbi:classes": 2465116,
-      "dbi:igroups": 6146207,
-      "dbi:groupsubjects": 2451522,
-      "dbi:old_igroups": 7657138,
-      "dbi:periods": 7707834,
-      "dbi:dayparts": 1465721,
-      "dbi:dates": 1735867,
-      "dbi:event_types": 1856593,
-      "dbi:halves": 8922302,
-      "dbi:officialtimetables": 3822547,
-      "timetables": 7581868,
-      "dbi:timetables": 6578866,
-      "dbi:students": 5021295
+      "dbi:teachers": 6365276,
+      "dbi:subjects": 2613557,
+      "dbi:classrooms": 2155082,
+      "dbi:classes": 8672194,
+      "dbi:igroups": 9094775,
+      "dbi:groupsubjects": 6968663,
+      "dbi:old_igroups": 6973021,
+      "dbi:periods": 3946163,
+      "dbi:dayparts": 4004353,
+      "dbi:dates": 1484170,
+      "dbi:event_types": 8178969,
+      "dbi:halves": 6385445,
+      "dbi:officialtimetables": 6044298,
+      "timetables": 2675650,
+      "dbi:timetables": 5650172,
+      "dbi:students": 2453326
     }
   }
 }
